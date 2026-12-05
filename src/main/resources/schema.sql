@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS students (
+    sid   VARCHAR(20) NOT NULL PRIMARY KEY,
+    name  VARCHAR(40) NOT NULL,
+    major VARCHAR(80) NOT NULL
+);
